@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "battery-health-keeper-python"
+dynamic = ["version"]
+description = "Limit max battery charge percentage for better battery health"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+bhk = "battery_keeper.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "battery_keeper.__version__" }
+
+[tool.setuptools]
+packages = ["battery_keeper"]

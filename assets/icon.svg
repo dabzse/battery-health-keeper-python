@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- Battery Health Keeper icon: battery outline + heartbeat pulse -->
+  <rect x="80" y="370" width="780" height="300" rx="110" fill="#ffffff" stroke="#0f172a" stroke-width="36"/>
+  <rect x="884" y="455" width="58" height="190" rx="40" fill="#0f172a"/>
+  <!-- charge fill (~75%) -->
+  <rect x="116" y="406" width="516" height="228" rx="80" fill="#22c55e"/>
+  <!-- heartbeat pulse -->
+  <polyline points="170,560 250,560 292,462 336,636 376,420 416,560 500,560 540,496 578,600 616,540 660,560"
+            fill="none" stroke="#0f172a" stroke-width="30"
+            stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
